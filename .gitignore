@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Model files (VERY IMPORTANT)
+saved_summary_model/
+
+# OS files
+.DS_Store
+
+# Env variables
+.env
